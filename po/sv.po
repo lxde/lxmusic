@@ -24,7 +24,6 @@ msgid "Official icon of xmms2 by Arnaud DIDRY"
 msgstr "Officiell ikon för xmms2 av Arnaud DIDRY"
 
 #: ../src/lxmusic.c:272
-#, fuzzy
 #| msgid ""
 #| "Music Player for LXDE\n"
 #| "Simple GUI XMMS2 client"
@@ -33,10 +32,9 @@ msgid ""
 "Simple XMMS2 GUI client"
 msgstr ""
 "Musikspelare för LXDE\n"
-"Enkel klient till XMMS2"
+"Enkel grafisk XMMS2-klient"
 
 #: ../src/lxmusic.c:434
-#, fuzzy
 #| msgid "_Show Main Window"
 msgid "Show Main Window"
 msgstr "_Visa huvudfönster"
@@ -127,7 +125,7 @@ msgstr "Open Sound System"
 #. ao
 #: ../src/lxmusic-plugin-config.c:27
 msgid "Cross-platform audio output library"
-msgstr "Cross-platform audio output library"
+msgstr "Plattformsoberoende bibliotek för ljudutmatning"
 
 #. pulse
 #: ../src/lxmusic-plugin-config.c:31
@@ -171,7 +169,7 @@ msgstr "Musikspelare"
 
 #: ../data/lxmusic.desktop.in.h:3
 msgid "Play your music files easily"
-msgstr "Spela din musik enkelt"
+msgstr "Spela upp dina musikfiler enkelt"
 
 #: ../data/lxmusic.ui.glade.h:1
 msgid "No Repeat"
@@ -198,7 +196,6 @@ msgid "_File"
 msgstr "_Arkiv"
 
 #: ../data/lxmusic.ui.glade.h:9
-#, fuzzy
 #| msgid "File Properties"
 msgctxt "menu"
 msgid "File Properties"
@@ -214,7 +211,7 @@ msgstr "_Växla till spellista"
 
 #: ../data/lxmusic.ui.glade.h:12
 msgid "_Locate Currently Played"
-msgstr "_Lokalisera aktuell uppspelning"
+msgstr "_Lokalisera spåret som spelas"
 
 #: ../data/lxmusic.ui.glade.h:13
 msgid "Add To Playlist"
@@ -234,7 +231,7 @@ msgstr "Ta bort från spellista"
 
 #: ../data/lxmusic.ui.glade.h:17
 msgid "Remove Selected Items"
-msgstr "Ta bort markerad"
+msgstr "Ta bort markerade objekt"
 
 #: ../data/lxmusic.ui.glade.h:18
 msgid "Remove All Items"
@@ -298,7 +295,7 @@ msgstr "Lägg till filer i spellistan"
 
 #: ../data/lxmusic.ui.glade.h:34
 msgid "Remove items from the playlist"
-msgstr "Tar bort objekt från spellista"
+msgstr "Ta bort objekt från spellistan"
 
 #: ../data/lxmusic.ui.glade.h:35
 msgid "Locate currently played track"
@@ -322,7 +319,7 @@ msgstr "Visa ikon i systemdocka"
 
 #: ../data/pref-dlg.ui.glade.h:3
 msgid "Minimize to system tray on close"
-msgstr "Minimera till systemdocka istället för att stänga av"
+msgstr "Minimera till systembrickan vid stängning"
 
 #: ../data/pref-dlg.ui.glade.h:4
 msgid ""
@@ -342,7 +339,7 @@ msgstr "Allmänt"
 
 #: ../data/pref-dlg.ui.glade.h:7
 msgid "Plugin: "
-msgstr "Instick: "
+msgstr "Insticksmodul: "
 
 #: ../data/pref-dlg.ui.glade.h:8
 msgid "Buffer Size: "
@@ -371,14 +368,13 @@ msgstr "Ljud"
 
 #: ../data/pref-dlg.ui.glade.h:14
 msgid "Default ID3 V1 Encoding: "
-msgstr "Standardiserad ID3 V1-kodning: "
+msgstr "Standardkodning för ID3v1: "
 
 #: ../data/pref-dlg.ui.glade.h:15
 msgid "Misc"
 msgstr "Diverse"
 
 #: ../data/track-info.ui.glade.h:1
-#, fuzzy
 #| msgid "File Properties"
 msgctxt "title"
 msgid "File Properties"
