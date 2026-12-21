@@ -773,7 +773,6 @@ static int on_track_info_received(xmmsv_t* value, void* user_data)
 	w = (GtkWidget*)gtk_builder_get_object(builder, "size");
 	gtk_label_set_text((GtkLabel*)w, buf);
     }
-    xmmsv_unref( value );
     return TRUE;
 }
 
