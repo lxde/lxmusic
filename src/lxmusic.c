@@ -572,7 +572,7 @@ void on_preference(GtkAction* act, gpointer data)
         xmmsc_result_notifier_set_full(res, on_pref_dlg_init_widget, g_object_ref(id3v1_encoding), g_object_unref );
         xmmsc_result_unref(res);
 
-        gtk_window_set_transient_for(GTK_WINDOW(dlg), (GtkWindow*)main_win);
+        gtk_window_set_transient_for(GTK_WINDOW(dlg), GTK_WINDOW(main_win));
         gtk_window_set_destroy_with_parent(GTK_WINDOW(dlg), TRUE);
         if( gtk_dialog_run(GTK_DIALOG(dlg)) == GTK_RESPONSE_OK )
         {
@@ -799,7 +799,7 @@ void on_file_properties(GtkAction* act, gpointer data)
                 xmmsc_result_notifier_set_full(res, on_track_info_received, g_object_ref(builder), g_object_unref);
                 xmmsc_result_unref(res);
 
-                gtk_window_set_transient_for(GTK_WINDOW(dlg), (GtkWindow*)main_win);
+                gtk_window_set_transient_for(GTK_WINDOW(dlg), GTK_WINDOW(main_win));
                 gtk_window_present(GTK_WINDOW(dlg));
             }
             g_object_unref(builder);
