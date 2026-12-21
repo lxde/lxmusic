@@ -242,13 +242,11 @@ gboolean on_main_win_delete_event(GtkWidget* win, GdkEvent* evt, gpointer user_d
 #else
     if( close_to_tray )
 #endif
-    {
         gtk_widget_hide( win );
-        return TRUE;
-    }
     else
         on_quit(NULL, NULL);
-    return FALSE;
+
+    return TRUE;
 }
 
 void on_main_win_destroy(GtkWidget* win)
